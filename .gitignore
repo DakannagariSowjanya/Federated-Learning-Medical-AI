@@ -1,0 +1,15 @@
+# Large datasets
+OpenI_Dataset/chest-xrays-indiana-university.zip
+OpenI_Dataset/extracted/images/
+Federated_Data/Centralized/
+Federated_Data/Global/
+
+# Trained model files
+*.pt
+*.pth
+
+# Images
+images/
+
+# Windows files
+desktop.ini
