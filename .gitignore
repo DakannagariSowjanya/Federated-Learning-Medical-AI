@@ -1,6 +1,19 @@
-﻿.venv/
+# Python environment
+.venv/
+venv/
 __pycache__/
 *.pyc
+
+# Secrets
 .env
+
+# Local database
 predictions.db
+*.db
+
+# Model files
 *.pt
+*.pth
+
+# Temporary files
+.DS_Store
