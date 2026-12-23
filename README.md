@@ -158,41 +158,53 @@ Image Features                  Text Features
 #PROJECT STRUCTURE
 Federated_Medical_AI/
 │
+├── .venv/                          # Python virtual environment (local only)
+│
 ├── Federated_Data/
 │   │
 │   ├── Hospital_A/
-│   │   ├── train/
-│   │   ├── val/
-│   │   ├── test/
 │   │   ├── reports.csv
-│   │   └── hospital_A_best_model.pt
+│   │   ├── train/
+│   │   │   └── reports.csv
+│   │   ├── val/
+│   │   │   └── reports.csv
+│   │   └── test/
+│   │       └── reports.csv
 │   │
 │   ├── Hospital_B/
-│   │   ├── train/
-│   │   ├── val/
-│   │   ├── test/
 │   │   ├── reports.csv
-│   │   ├── hospital_B_best_model.pth
-│   │   └── hospital_B_final_results.csv
+│   │   ├── hospital_B_final_results.csv
+│   │   ├── train/
+│   │   │   └── reports.csv
+│   │   ├── val/
+│   │   │   └── reports.csv
+│   │   └── test/
+│   │       └── reports.csv
 │   │
 │   ├── Hospital_C/
+│   │   ├── reports.csv
 │   │   ├── train/
+│   │   │   └── reports.csv
 │   │   ├── val/
-│   │   ├── test/
-│   │   └── reports.csv
-│   │
-│   ├── Centralized/
-│   │   └── centralized_best_model.pt
+│   │   │   └── reports.csv
+│   │   └── test/
+│   │       └── reports.csv
 │   │
 │   └── Global/
-│       └── fedavg_global_model.pt
+│       └── fedavg_global_model.pt  # Local model file, excluded from GitHub
 │
-├── federated_learning.ipynb
+├── app.py                          # Flask application and frontend
 │
-├── images/
+├── database.py                     # SQLite database operations
 │
-├── OpenI_Dataset/
+├── model.py                        # Multimodal model loading and inference
 │
-├── .gitignore
+├── federated_learning.ipynb        # Federated learning implementation
 │
-└── README.md
+├── predictions.db                  # Local SQLite database (ignored by Git)
+│
+├── README.md                       # Project documentation
+│
+├── .gitignore                      # Files excluded from GitHub
+│
+└── .gitattributes                  # Git LFS configuration
